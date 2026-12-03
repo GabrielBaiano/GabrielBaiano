@@ -4,17 +4,12 @@
     <img width="80" height="80" src="https://github.com/GabrielBaiano.png?size=200" alt="Gabriel Gama" />
   </a>
   <br>
-  <a href="https://www.linkedin.com/in/gabriel-gama-6301633b2/"><img width="20" height="20" src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
-  <a href="https://github.com/GabrielBaiano"><img width="20" height="20" src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
-  <a href="mailto:gabrielngama@gmail.com"><img width="20" height="20" src="https://skillicons.dev/icons?i=gmail" alt="E-Mail" /></a>
-  <br>
   <br>
   Hi, I'm Gabriel, Front-end Developer from Brazil 🇧🇷
   <br>
   <a href="https://www.linkedin.com/in/gabriel-gama-6301633b2/">LinkedIn</a> • 
   <a href="https://github.com/GabrielBaiano">GitHub</a> • 
-  <a href="mailto:gabrielngama@gmail.com">E-Mail</a> • 
-  <a href="https://gabrielbaiano.vercel.app/">Portfolio</a>
+  <a href="mailto:gabrielngama@gmail.com">E-Mail</a>
   <br>
   <br>
 </div>
