@@ -5,7 +5,7 @@
   </a>
   <br>
   <br>
-  Hi, I'm Gabriel, Front-end Developer from Brazil 🇧🇷
+  Hi, I'm Gabriel, Front-end Developer from Brazil.
   <br>
   <a href="https://www.linkedin.com/in/gabriel-gama-6301633b2/">LinkedIn</a> • 
   <a href="https://github.com/GabrielBaiano">GitHub</a> • 
