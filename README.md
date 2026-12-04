@@ -48,7 +48,7 @@
   <table align="right">
       <tr>
           <td>
-            🚀 &nbsp;&nbsp;My portfolio & cool websites
+            >&nbsp;&nbsp;My portfolio & cool websites
           </td>
       </tr>
   </table>
