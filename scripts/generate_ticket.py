@@ -585,16 +585,16 @@ class TicketGenerator:
         """Slice 5: Clean modern minimalist stats grid without divider lines (height 108, y: 464..572)"""
         if profile_data is None:
             profile_data = {}
-        c_val = profile_data.get("commits", "+54 / wk")
-        s_val = profile_data.get("streak", "28 days")
-        r_val = profile_data.get("rank", "Top 5%")
+        c_val = profile_data.get("commits", "—")
+        s_val = profile_data.get("streak", "—")
+        r_val = profile_data.get("rank", "—")
         l_val = profile_data.get("location", "Salvador, BR")
         d_val = profile_data.get("date", "03/Oct/2026")
 
         text_spec = [
             (34, 38, "COMMITS", "Fira Sans Condensed", 10.5, True),
             (142, 38, "STREAK", "Fira Sans Condensed", 10.5, True),
-            (248, 38, "RANK", "Fira Sans Condensed", 10.5, True),
+            (248, 38, "YEAR", "Fira Sans Condensed", 10.5, True),
             (34, 55, c_val, "Fira Mono", 13.5, True),
             (142, 55, s_val, "Fira Mono", 13.5, True),
             (248, 55, r_val, "Fira Mono", 13.5, True),
@@ -669,9 +669,9 @@ class TicketGenerator:
         else:
             title = profile_data.get("title", "GABRIEL GAMA · 2026")
             subtitle = profile_data.get("subtitle", "Front-end Developer • Brazil")
-            c_val = profile_data.get("commits", "+54 / wk")
-            s_val = profile_data.get("streak", "28 days")
-            r_val = profile_data.get("rank", "Top 5%")
+            c_val = profile_data.get("commits", "—")
+            s_val = profile_data.get("streak", "—")
+            r_val = profile_data.get("rank", "—")
             l_val = profile_data.get("location", "Salvador, BR")
             d_val = profile_data.get("date", "03/Oct/2026")
             
@@ -700,7 +700,7 @@ class TicketGenerator:
             t_stats = cairo_text_to_path([
                 (34, 38, "COMMITS", "Fira Sans Condensed", 10.5, True),
                 (142, 38, "STREAK", "Fira Sans Condensed", 10.5, True),
-                (248, 38, "RANK", "Fira Sans Condensed", 10.5, True),
+                (248, 38, "YEAR", "Fira Sans Condensed", 10.5, True),
                 (34, 55, c_val, "Fira Mono", 13.5, True),
                 (142, 55, s_val, "Fira Mono", 13.5, True),
                 (248, 55, r_val, "Fira Mono", 13.5, True),
@@ -782,9 +782,9 @@ class TicketGenerator:
             profile_data = {
                 "title": "GABRIEL GAMA · 2026",
                 "subtitle": "Front-end Developer • Brazil",
-                "commits": "+54 / wk",
-                "streak": "28 days",
-                "rank": "Top 5%",
+                "commits": "—",
+                "streak": "—",
+                "rank": "—",
                 "location": "Salvador, BR",
                 "date": datetime.datetime.now().strftime("%d/%b/%Y")
             }
@@ -976,9 +976,9 @@ class TicketGenerator:
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Generate Vintage Cinema Ticket")
-    parser.add_argument("--commits", default="+54 / wk", help="Weekly commits count")
-    parser.add_argument("--streak", default="28 days", help="Active streak")
-    parser.add_argument("--rank", default="Top 5%", help="Rank or badge")
+    parser.add_argument("--commits", default="—", help="Weekly commit contributions")
+    parser.add_argument("--streak", default="—", help="Current contribution streak")
+    parser.add_argument("--rank", default="—", help="Contributions in the last year")
     parser.add_argument("--date", default=None, help="Ticket date (defaults to today)")
     parser.add_argument("--location", default="Salvador, BR", help="Location")
     parser.add_argument("--quote-id", default=None, help="Specific quote ID")
